@@ -1,16 +1,55 @@
-# React + Vite
+# Theme Switcher
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Simple Light/Dark Mode Toggle using React Context and MUI
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This is a **Theme Switcher** project.
+It allows users to switch between light and dark modes across the entire app.
 
-## React Compiler
+Uses React Context for global state and Material UI for styling.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Works on **mobile** and **desktop** screens.
 
-## Expanding the ESLint configuration
+## What’s Inside
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Global theme context
+* Light / Dark mode toggle
+* Icon-based switch (sun / moon)
+* MUI theme system
+* Clean and minimal UI
+* Responsive layout
+
+## Built With
+
+* React (Vite)
+* Material UI (MUI)
+* React Hooks (`useState`, `useContext`, `useMemo`)
+
+## Style Guide
+
+* **Layout:** Centered minimal design
+* **Theme Modes:** Light / Dark
+
+### Colors
+
+* **Light Background:** #ffffff
+* **Dark Background:** #121212
+* **Text Light:** #000000
+* **Text Dark:** #ffffff
+
+### UI
+
+* Clean typography
+* Icon-based interaction
+* Smooth theme transition
+
+## Features
+
+* Toggle between light and dark mode
+* Global state using Context API
+* Smooth UI transition
+* Minimal and clean design
+* Responsive layout
+
+**Hope you enjoy this project ✨**
